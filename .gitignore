@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node
+node_modules/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+
+# Logs
+*.log
+relay-errors.log
+relay-debug.log
+
+# Docker
+postgres_data/
+
+# Parsers
+parsers/*/browser_profile/
+parsers/*/__pycache__/
+parsers/*/venv/
+parsers/*/*.pyc
+parsers/*/output/*.csv
+parsers/*/output/*.xlsx

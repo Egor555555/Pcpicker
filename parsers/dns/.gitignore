@@ -1,0 +1,12 @@
+browser_profile/
+output/
+__pycache__/
+*.pyc
+debug_*.html
+*_out.txt
+catalog_sample.json
+city_*.json
+chars_api.json
+specs_debug.json
+explore_dns.py
+test_*.py
